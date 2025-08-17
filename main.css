@@ -1,0 +1,50 @@
+body{
+    background-color: brown;
+}
+.aaa{
+text-align: center;
+color: white;
+width: 1200px;
+height: 40px;
+background-color: aqua;
+}
+.bbb{
+width: 1200px;
+height: 900px;
+background-color: beige;
+}
+   img {
+    width: 200px;
+    height: auto;
+    object-fit: cover; /* или contain, чтобы управлять масштабированием */
+}
+.ddd{
+    width: 270px;
+    height: 270px;
+ text-align: center;
+ background-color: white;
+ border: 2px solid black;
+ border-radius: 2%;
+}
+button{
+    background-color: black;
+    color: white;
+    border: 0px solid black;
+    border-radius: 4px;
+}
+.ggg{
+     width: 270px;
+    height: 240px;
+ text-align: center;
+ background-color: white;
+ border: 2px solid black;
+ border-radius: 2%;
+}
+.fff{
+     width: 270px;
+    height: 300px;
+ text-align: center;
+ background-color: white;
+ border: 2px solid black;
+ border-radius: 2%;
+}
